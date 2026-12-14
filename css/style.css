@@ -9,6 +9,7 @@
     background-color: #333;
     z-index: 4;
     gap : 20px 20px;
+    height: 100vh ;
 }
 
 .on-resize{
