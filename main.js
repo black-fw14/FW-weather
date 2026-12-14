@@ -91,6 +91,7 @@ Button.onclick = ()=> {
         }
         if (MyRequest.readyState == 4 && MyRequest.status == 200) {
             document.querySelector(".on-API").style.setProperty("display", "none", "important");
+            search.value = "";
             let onAPI = document.querySelectorAll(".on-API li");
             onAPI.forEach((li)=>{
                 li.style.setProperty("display", "none", "important");
