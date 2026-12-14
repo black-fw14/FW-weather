@@ -5,7 +5,7 @@ window.onresize = ()=>{
     document.querySelector(".on-resize").style.setProperty("display", "flex", "important");
     this.setTimeout(()=>{
         document.querySelector(".on-resize").style.setProperty("display", "none", "important");
-    }, 700);
+    }, 300);
 }
 /************************************************************************************************** */
 const apikey = "45925a1c7e015aef6a9ece5ddc6bec8d";
