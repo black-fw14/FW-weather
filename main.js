@@ -1,5 +1,9 @@
+let search = document.getElementById("search");
+let Button = document.querySelector(".search button");
+/************************************************************************************************** */
 window.onload = ()=>{
     document.querySelector(".on-load").style.setProperty("display", "none", "important");
+    search.focus();
 }
 window.onresize = ()=>{
     document.querySelector(".on-resize").style.setProperty("display", "flex", "important");
@@ -15,9 +19,6 @@ let Country ;
 let Humidity ;
 let Wind ;
 let Weather ;
-/************************************************************************************************** */
-let search = document.getElementById("search");
-let Button = document.querySelector(".search button");
 /************************************************************************************************** */
 function WeatherIcon(Weather) {
     let Icon = document.querySelector(".weather-icon i");
