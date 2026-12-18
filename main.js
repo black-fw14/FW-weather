@@ -5,16 +5,12 @@ window.onload = ()=>{
     document.querySelector(".on-load").style.setProperty("display", "none", "important");
     search.focus();
 }
-window.onresize = ()=>{
-    document.querySelector(".on-resize").style.setProperty("display", "flex");
-    this.setTimeout(()=>{
-        document.querySelector(".on-resize").style.setProperty("display", "none" );
-    }, 300);
-}
 /************************************************************************************************** */
 const apikey = "45925a1c7e015aef6a9ece5ddc6bec8d";
 const apireq = "https://api.openweathermap.org/data/2.5/weather?units=metric&lang=en";
 let Temp;
+let Min_Temp;
+let Max_Temp;
 let Country ;
 let Humidity ;
 let Wind ;
@@ -88,6 +84,7 @@ Button.onclick = ()=> {
             document.querySelector(".weather-icon i").style.color = "red";
         }
         if (MyRequest.readyState == 4 && MyRequest.status == 200) {
+            console.log(MyRequest.responseText)
             search.value = "";
             document.querySelector(".on-API").style.setProperty("display", "none", "important");
             let onAPI = document.querySelectorAll(".on-API li");
@@ -96,13 +93,17 @@ Button.onclick = ()=> {
             })
             MyData = JSON.parse(MyRequest.responseText);
             Temp = Math.round(MyData.main.temp);
+            Min_Temp = Math.round(MyData.main.temp_min);
+            Max_Temp = Math.round(MyData.main.temp_max);
             Humidity = Math.round(MyData.main.humidity);
             Wind = MyData.wind.speed;
             Weather = MyData.weather[0].main;
+            document.querySelector(".Min-Tem").innerHTML = Min_Temp + "°C";
+            document.querySelector(".Max-Tem").innerHTML = Max_Temp + "°C";
             document.querySelector(".temp").innerHTML = Temp + "°C";
             document.querySelector(".city").innerHTML = Country + " || " + MyData.sys.country;
             document.querySelector(".humidity").innerHTML = Humidity + "%";
-            document.querySelector(".wind").innerHTML = Wind + "km";
+            document.querySelector(".wind").innerHTML = Wind +"KM";
             WeatherIcon(Weather);
         }
     }
