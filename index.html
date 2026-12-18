@@ -12,7 +12,7 @@
 </head>
 <body>
     <!--Load th Page                                  ---------------------------------------              -->
-    <div class="on-load position-absolute h-100 w-100 top-0 left-0 d-flex justify-content-center align-items-center flex-column">
+    <div class="on-load position-absolute w-100 top-0 left-0 d-flex justify-content-center align-items-center flex-column">
         <p>this page developed by ENG.Fwad Dalleh : )</p>
         <ul class="d-flex justify-content-center align-items-center">
             <li></li>
@@ -21,19 +21,15 @@
         </ul>
     </div>
     <!--REsize the Page                                  ---------------------------------------              -->
-    <div class="on-resize position-absolute h-100 w-100 top-0 left-0 justify-content-center align-items-center flex-column">
-        <h1>FWad is Ur Uncle</h1>
-    </div>
-    <!--REsize the Page                                  ---------------------------------------              -->
         <ul class="justify-content-center align-items-center position-absolute top-0 left-0 w-100 h-100 on-API">
             <li></li>
             <li class="tow"></li>
             <li class="three"></li>
         </ul>
     <!-- -------------------                               ---------------------------------------              -->
-    <div class="container d-flex justify-content-center align-items-center flex-column v-100 mx-auto my-5 p-4">
+    <div class="container d-flex justify-content-center align-items-center flex-column h-100 v-100 mx-auto my-5 p-4">
         <div class="search d-flex justify-content-center align-items-center m-2">
-            <input placeholder="Enter ur city,not country !" autofocus type="search" name="search" id="search">
+            <input placeholder="Enter ur city,not country !" type="search" autofocus name="search" id="search">
             <button><i class="fa-solid fa-magnifying-glass fa-bounce"></i></button>
         </div>
         <div class="weather text-center mt-5">
@@ -41,19 +37,37 @@
             <h3 class="temp mt-3">--°C</h3>
             <h2 class="city">----</h2>
         </div>
-        <div class="detiles d-flex justify-content-between align-items-center m-2 ">
-            <div class="col flex-sm-row flex-column d-flex justify-content-between align-items-center">
-                <div class="weather-icon"><i class="fa-solid fa-droplet"></i></div>
-                <div>
-                    <h4 class="humidity">XX %</h4>
-                    <h4>Humidity</h4>
+        <div class="con-det d-flex justify-content-between align-items-center m-2 flex-column flex-lg-row">
+            <div class="detiles d-flex justify-content-between align-items-center m-2 ">
+                <div class="col flex-sm-row flex-column d-flex justify-content-between align-items-center">
+                    <div class="weather-icon"><i class="fa-solid fa-temperature-arrow-down"></i></div>
+                    <div>
+                        <h4>Minim</h4>
+                        <h4 class="Min-Tem">--</h4>
+                    </div>
+                </div>
+                <div class="col flex-sm-row flex-column d-flex justify-content-between align-items-center">
+                    <div class="weather-icon"><i class="fa-solid fa-temperature-arrow-up"></i></div>
+                    <div>
+                        <h4>Maxim</h4>
+                        <h3 class="Max-Tem">--</h3>
+                    </div>
                 </div>
             </div>
-            <div class="col flex-sm-row flex-column d-flex justify-content-between align-items-center">
-                <div class="weather-icon"><i class="fa-solid fa-wind"></i></div>
-                <div>
-                    <h3 class="wind">X km</h3>
-                    <h4>Wind</h4>
+            <div class="detiles d-flex justify-content-between align-items-center m-2 ">
+                <div class="col flex-sm-row flex-column d-flex justify-content-between align-items-center">
+                    <div class="weather-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <div>
+                        <h4>Humidity</h4>
+                        <h4 class="humidity">XX %</h4>
+                    </div>
+                </div>
+                <div class="col flex-sm-row flex-column d-flex justify-content-between align-items-center">
+                    <div class="weather-icon"><i class="fa-solid fa-wind"></i></div>
+                    <div>
+                        <h4>Wind</h4>
+                        <h3 class="wind">X km</h3>
+                    </div>
                 </div>
             </div>
         </div>
