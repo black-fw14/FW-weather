@@ -12,19 +12,6 @@
     height: 100vh;
 }
 
-.on-resize{
-    backdrop-filter: blur(100px);
-    background-color: transparent;
-    z-index: 4;
-    display: none;
-}
-
-@media (max-width:591px) {
-    .on-resize{
-        display: none !important;
-    }
-}
-
 ul{
     list-style: none;
     z-index: 4;
@@ -71,26 +58,14 @@ ul li.three{
     margin: 10px;
     display: none;
 }
+/*---------------------------------------------------*/
 .container{
     background:linear-gradient(-45deg,rgb(27, 206, 170),rgb(16, 132, 227));
     border-radius: 20px;
-    max-width: 670px;
+    width: 70%;
+    max-width: 90%;
 }
-@media (max-width:591px) {
-    .container {
-        width: 90% !important;
-    }
-}
-@media (max-width:768px) {
-    .container {
-        width: 75% !important;
-    }
-}
-@media (min-width:769px) {
-    .container {
-        width: 50% !important;
-    }
-}
+
 .search{
     gap: 10px;
 }
@@ -113,7 +88,9 @@ ul li.three{
 .search button i{
     color:#333;
 }
-
+.weather-icon{
+    margin: 20px;
+}
 .weather-icon i{
     font-size: 50px;
     margin-bottom:20px ;
@@ -126,11 +103,20 @@ ul li.three{
 .weather-icon i.fa-droplet{
     color:rgb(6, 6, 185);
 }
-
+.col div,
+.col h3,
+.col h4{
+    text-align: center;
+}
 .weather-icon i.fa-wind{
     color:rgb(223, 208, 138);
 }
-
+.weather-icon i.fa-temperature-arrow-up{
+    color:rgb(243, 90, 90);
+}
+.weather-icon i.fa-temperature-arrow-down{
+    color:rgb(90, 202, 243);
+}
 .fa-magnifying-glass{
     --fa-animation-duration: 2s;
 }
