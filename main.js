@@ -102,7 +102,7 @@ Button.onclick = ()=> {
             document.querySelector(".temp").innerHTML = Temp + "°C";
             document.querySelector(".city").innerHTML = Country + " || " + MyData.sys.country;
             document.querySelector(".humidity").innerHTML = Humidity + "%";
-            document.querySelector(".wind").innerHTML = Wind + "km/h";
+            document.querySelector(".wind").innerHTML = Wind + "km";
             WeatherIcon(Weather);
         }
     }
