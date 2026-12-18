@@ -116,6 +116,7 @@ ul li.three{
 
 .weather-icon i{
     font-size: 50px;
+    margin-bottom:20px ;
 }
 
 .weather-icon i.weather-state{
