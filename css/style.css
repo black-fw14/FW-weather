@@ -9,7 +9,7 @@
     background-color: #333;
     z-index: 4;
     gap : 20px 20px;
-    height: 100vh ;
+    height: 100vh;
 }
 
 .on-resize{
@@ -17,6 +17,12 @@
     background-color: transparent;
     z-index: 4;
     display: none;
+}
+
+@media (max-width:768px) {
+    .on-resize{
+        display: none !important;
+    }
 }
 
 ul{
@@ -58,7 +64,11 @@ ul li.three{
 
 .on-API li{
     z-index: 4;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
     background-color: #333;
+    margin: 10px;
     display: none;
 }
 .container{
