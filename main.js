@@ -6,9 +6,9 @@ window.onload = ()=>{
     search.focus();
 }
 window.onresize = ()=>{
-    document.querySelector(".on-resize").style.setProperty("display", "flex", "important");
+    document.querySelector(".on-resize").style.setProperty("display", "flex");
     this.setTimeout(()=>{
-        document.querySelector(".on-resize").style.setProperty("display", "none", "important");
+        document.querySelector(".on-resize").style.setProperty("display", "none" );
     }, 300);
 }
 /************************************************************************************************** */
@@ -62,6 +62,11 @@ function WeatherIcon(Weather) {
 }
 /************************************************************************************************** */
 Button.onclick = ()=> {
+    document.querySelector(".on-API").style.setProperty("display", "flex", "important");
+    let onAPI = document.querySelectorAll(".on-API li");
+    onAPI.forEach((li)=>{
+        li.style.setProperty("display", "inline-block", "important");
+    })
     let Mycity = search.value.toLowerCase().trim();
     Country = Mycity[0].toUpperCase() + Mycity.slice(1);
     let MyRequest = new XMLHttpRequest();
@@ -69,13 +74,6 @@ Button.onclick = ()=> {
     MyRequest.send();
     let MyData;
     MyRequest.onreadystatechange=  () => {
-        if (MyRequest.readyState < 4) {
-            document.querySelector(".on-API").style.setProperty("display", "flex", "important");
-            let onAPI = document.querySelectorAll(".on-API li");
-            onAPI.forEach((li)=>{
-                li.style.setProperty("display", "inline-block", "important");
-            })
-        }
         if (MyRequest.readyState == 4 && MyRequest.status == 404) {
             document.querySelector(".on-API").style.setProperty("display", "none", "important");
             let onAPI = document.querySelectorAll(".on-API li");
@@ -90,8 +88,8 @@ Button.onclick = ()=> {
             document.querySelector(".weather-icon i").style.color = "red";
         }
         if (MyRequest.readyState == 4 && MyRequest.status == 200) {
-            document.querySelector(".on-API").style.setProperty("display", "none", "important");
             search.value = "";
+            document.querySelector(".on-API").style.setProperty("display", "none", "important");
             let onAPI = document.querySelectorAll(".on-API li");
             onAPI.forEach((li)=>{
                 li.style.setProperty("display", "none", "important");
