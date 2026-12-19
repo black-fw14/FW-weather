@@ -84,7 +84,6 @@ Button.onclick = ()=> {
             document.querySelector(".weather-icon i").style.color = "red";
         }
         if (MyRequest.readyState == 4 && MyRequest.status == 200) {
-            console.log(MyRequest.responseText)
             search.value = "";
             document.querySelector(".on-API").style.setProperty("display", "none", "important");
             let onAPI = document.querySelectorAll(".on-API li");
@@ -93,9 +92,9 @@ Button.onclick = ()=> {
             })
             MyData = JSON.parse(MyRequest.responseText);
             Temp = Math.round(MyData.main.temp);
-            Min_Temp = Math.round(MyData.main.temp_min);
-            Max_Temp = Math.round(MyData.main.temp_max);
-            Humidity = Math.round(MyData.main.humidity);
+            Min_Temp = MyData.main.temp_min;
+            Max_Temp = MyData.main.temp_max;
+            Humidity = MyData.main.humidity;
             Wind = MyData.wind.speed;
             Weather = MyData.weather[0].main;
             document.querySelector(".Min-Tem").innerHTML = Min_Temp + "°C";
