@@ -94,7 +94,7 @@ Button.onclick = ()=> {
             Temp = Math.round(MyData.main.temp);
             Min_Temp = MyData.main.temp_min;
             Max_Temp = MyData.main.temp_max;
-            Humidity = MyData.main.humidity;
+            Humidity = Math.round(MyData.main.humidity);
             Wind = MyData.wind.speed;
             Weather = MyData.weather[0].main;
             document.querySelector(".Min-Tem").innerHTML = Min_Temp + "°C";
