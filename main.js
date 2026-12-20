@@ -77,6 +77,8 @@ Button.onclick = ()=> {
                 li.style.setProperty("display", "none", "important");
             })
             document.querySelector(".city").innerHTML = "City Not Found";
+            document.querySelector(".Min-Tem").innerHTML = "--°C";
+            document.querySelector(".Max-Tem").innerHTML = "--°C";
             document.querySelector(".temp").innerHTML = "--" + "°C";
             document.querySelector(".humidity").innerHTML = "X " + "%";
             document.querySelector(".wind").innerHTML = "X " + "km/h";
